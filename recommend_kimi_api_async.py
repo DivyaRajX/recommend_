@@ -1,13 +1,12 @@
 # recommend_kimi_api_async.py
+from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 from typing import Optional, Dict, Any
 import os, json, re, asyncio, time
 import httpx
 
-os.environ['HF_TOKEN'] = 'hf_dgTrUsVTijkAVBsjwREMPCuKzZBFHmOma'  
-
-
+load_dotenv()
 ALFA_BASE = os.environ.get("ALFA_BASE", "https://alfa-leetcode-api.onrender.com")
 HF_TOKEN = os.environ.get("HF_TOKEN")
 # HF_TOKEN = os.environ("HF_TOKEN")
