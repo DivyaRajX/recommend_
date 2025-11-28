@@ -5,11 +5,13 @@ from typing import Optional, Dict, Any
 import os, json, re, asyncio, time
 import httpx
 
-os.environ['HF_TOKEN'] = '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'  # temporary hack for OpenAI client
+os.environ['HF_TOKEN'] = 'hf_dgTrUsVTijkAVBsjwREMPCuKzZBFHmOma'  
 
 
 ALFA_BASE = os.environ.get("ALFA_BASE", "https://alfa-leetcode-api.onrender.com")
 HF_TOKEN = os.environ.get("HF_TOKEN")
+# HF_TOKEN = os.environ("HF_TOKEN")
+# print("HF_TOKEN:", HF_TOKEN)
 MODEL_NAME = os.environ.get("MODEL_NAME", "moonshotai/Kimi-K2-Thinking")
 SUB_LIMIT_MAX = 1000
 ALFA_CACHE_TTL = int(os.environ.get("ALFA_CACHE_TTL", "300"))  # seconds
